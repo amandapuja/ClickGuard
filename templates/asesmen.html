@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block title %}Asesmen — ClickGuard{% endblock %}
+{% block nav %}<span style="color:var(--mute);font-size:.85rem">Kode peserta {{ rid }}</span>{% endblock %}
+{% block body %}<main class="stage" id="app" data-csrf="{{ csrf_token() }}">
+<script type="application/json" id="items">{{ items|tojson }}</script>
+<div id="quiz"><div class="steps" id="steps" aria-hidden="true"></div><div class="count"><span id="counter"></span><span>Pilih satu, lalu tentukan keyakinan</span></div>
+<div class="stim"><div class="q">Menurut Anda, contoh ini:</div><code id="stim"></code></div>
+<div class="answers"><button class="ans" data-v="Phishing" aria-pressed="false">Phishing</button><button class="ans" data-v="Legitimate" aria-pressed="false">Legitimate</button></div>
+<div class="conf" id="conf" hidden><h3>Seberapa yakin Anda?</h3><div class="scale" id="scale">{% for i in range(1,6) %}<button data-c="{{ i }}" aria-pressed="false" aria-label="Keyakinan {{ i }} dari 5">{{ i }}</button>{% endfor %}</div>
+<div class="ends"><span>1 = sangat ragu</span><span>5 = sangat yakin</span></div>
+<button class="btn block" id="next" disabled>Lanjut</button></div></div>
+<div id="result" hidden></div><p class="hint" id="err" role="alert" style="color:var(--red)"></p></main>
+<script src="{{ url_for('static', filename='asesmen.js') }}"></script>{% endblock %}

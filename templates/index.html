@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% block title %}ClickGuard — Asesmen pengenalan phishing{% endblock %}
+{% block nav %}<a href="{{ url_for('login') }}">Admin</a>{% endblock %}
+{% block body %}<main class="wrap"><section class="hero"><div>
+<h1>Seberapa jeli Anda membedakan tautan phishing?</h1>
+<p class="lede">Lima contoh, sekitar dua menit. Pilih mana yang phishing dan mana yang sah, lalu lihat penjelasannya. Jawaban Anda membantu penelitian Teori Peluang di Telkom University.</p>
+<div class="link-demo">kampus<b>[.]</b>example — jadwal akademik<small>Contoh tampilan soal. Titik dalam kurung siku berarti tautan sudah dinonaktifkan, jadi tidak bisa diklik.</small></div>
+<ul class="rules"><li>Semua contoh hanya teks. Jangan membuka, menyalin ke browser, atau memasukkan kata sandi.</li>
+<li>Akses terbatas admin: nama dan instansi Anda hanya dapat dilihat oleh admin untuk rekapitulasi peserta, tidak ditampilkan ke publik.</li>
+<li>Waktu menjawab dan tingkat keyakinan dicatat otomatis untuk analisis peluang.</li></ul></div>
+<form class="card" method="post" action="{{ url_for('mulai') }}"><h2>Mulai asesmen</h2>
+{% if error %}<div class="err" role="alert">{{ error }}</div>{% endif %}
+<input type="hidden" name="csrf" value="{{ csrf_token() }}">
+<div class="field"><label for="full_name">Nama lengkap</label><input id="full_name" name="full_name" type="text" maxlength="80" placeholder="cth: Nadia Putri Maharani" autocomplete="name" required></div>
+<div class="field"><label for="group">Status Anda</label><select id="group" name="group" required>{% for g in groups %}<option value="{{ g }}">{% if g == 'Karyawan' %}Karyawan Kantor (PT / Perusahaan){% elif g == 'Siswa' %}Siswa Sekolah (SMA / SMK / Sederajat){% elif g == 'Mahasiswa' %}Mahasiswa (Perguruan Tinggi){% else %}Umum{% endif %}</option>{% endfor %}</select></div>
+<div class="field"><label for="affiliation" id="aff-label">Jurusan &amp; Kampus</label><input id="affiliation" name="affiliation" type="text" maxlength="120" placeholder="cth: S1 Teknik Informatika · Telkom University" required></div>
+<div class="field"><label for="age">Kelompok usia <span style="font-weight:400;color:var(--mute)">(opsional)</span></label><select id="age" name="age">{% for a in ages %}<option value="{{ a }}">{{ a or 'Tidak ingin menyebutkan' }}</option>{% endfor %}</select></div>
+<div class="field"><label class="check"><input type="checkbox" name="consent" value="ya" required><span>Saya memahami tujuan penelitian ini, keikutsertaan bersifat sukarela, dan data saya hanya diakses oleh admin penelitian.</span></label></div>
+<button class="btn block" type="submit">Mulai asesmen</button><p class="hint" style="margin-top:12px">Tidak setuju? Cukup tutup halaman ini; tidak ada data yang disimpan.</p></form></section>
+<footer class="foot">ClickGuard · Tugas Besar Teori Peluang · Telkom University. Contoh stimulus bersifat simulasi.</footer></main>
+<script src="{{ url_for('static', filename='index.js') }}"></script>{% endblock %}

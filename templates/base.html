@@ -1,0 +1,6 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}ClickGuard{% endblock %}</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><header class="top"><div class="wrap"><img class="logo" src="{{ url_for('static', filename='logo-telkom.png') }}" alt="Telkom University"><a class="brand" href="/" style="text-decoration:none;color:inherit">Click<span>Guard</span></a>
+<nav>{% block nav %}{% endblock %}</nav></div></header>
+{% block body %}{% endblock %}
+</body></html>

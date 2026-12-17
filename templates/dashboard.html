@@ -1,0 +1,94 @@
+{% extends "base.html" %}{% block title %}Ringkasan — ClickGuard admin{% endblock %}
+{% block nav %}{% set active='dash' %}{% include "_adminnav.html" %}{% endblock %}
+{% block body %}<main class="wrap page" id="dash-app" data-csrf="{{ csrf_token() }}" data-source="{{ source }}" data-group="{{ group }}">
+<div class="head-row"><h1 style="font-size:1.8rem;margin:0">Ringkasan data</h1><span class="badge demo">DB: {{ db_backend }}</span></div>
+{% if default_pw %}<div class="warn" role="alert">Kata sandi admin masih bawaan. Ganti dengan variabel lingkungan <code>ADMIN_PASSWORD</code> sebelum situs dipublikasikan.</div>{% endif %}
+
+<div class="live-bar">
+  <span class="live-pill" id="live-pill"><span class="live-dot"></span><span id="live-status">LIVE · REAL-TIME</span></span>
+  <div class="live-meta">
+    <span>Jam: <b id="wib-clock">--:--:-- WIB</b></span>
+    <span>Sinkronisasi: <b id="last-sync">Baru saja</b></span>
+    <span>Nyata: <b id="cnt-real">{{ counts.FIELD_OBSERVATION }}</b> · Dummy: <b id="cnt-demo">{{ counts.SYNTHETIC_DEMO }}</b></span>
+  </div>
+  <div class="live-actions">
+    <button class="btn ghost sm" type="button" id="btn-live-toggle">Jeda Live</button>
+    <button class="btn ghost sm" type="button" id="btn-sim-one">+ Simulasikan 1 Peserta</button>
+    <button class="btn ghost sm" type="button" id="btn-sim-auto">Auto-Simulasi: OFF</button>
+    <button class="btn ghost sm" type="button" id="btn-reset-dummy">Reset Dummy</button>
+  </div>
+</div>
+
+{% include "_filters.html" %}
+{% if source in ('ALL','SYNTHETIC_DEMO') and counts.SYNTHETIC_DEMO %}<div class="note" id="demo-note">Menampilkan data dummy realistis (<span id="note-demo-count">{{ counts.SYNTHETIC_DEMO }}</span> peserta: Mahasiswa, Karyawan PT, &amp; Siswa) dan pengisian nyata (<span id="note-real-count">{{ counts.FIELD_OBSERVATION }}</span> peserta). Gunakan filter <b>Pengisian nyata</b> untuk laporan akhir.</div>{% endif %}
+
+{% if not s.n_responses %}
+<div class="card" id="empty-card">Belum ada data untuk filter ini.</div>
+{% else %}
+<div class="kpis" id="kpi-grid">
+<div class="kpi"><span>Respons</span><b id="k-resp">{{ s.n_responses }}</b></div>
+<div class="kpi"><span>Peserta</span><b id="k-part">{{ s.n_respondents }}</b></div>
+<div class="kpi"><span>Akurasi</span><b id="k-acc">{{ '%.0f'|format(s.accuracy*100) }}%</b></div>
+<div class="kpi"><span>P(salah)</span><b id="k-pwrong">{{ '%.3f'|format(s.p_wrong) }}</b></div>
+<div class="kpi"><span>Phishing terlewat</span><b id="k-miss">{{ s.miss_phishing.k }}/{{ s.miss_phishing.n }}</b></div>
+<div class="kpi"><span>Legitimate salah ditandai</span><b id="k-false">{{ s.false_alarm.k }}/{{ s.false_alarm.n }}</b></div>
+<div class="kpi"><span>E[X] kesalahan</span><b id="k-ex">{% if s.X %}{{ '%.2f'|format(s.X.mean) }}{% else %}—{% endif %}</b></div>
+<div class="kpi"><span>Var(X)</span><b id="k-varx">{% if s.X %}{{ '%.3f'|format(s.X.var) }}{% else %}—{% endif %}</b></div>
+<div class="kpi"><span>SD(X)</span><b id="k-sdx">{% if s.X %}{{ '%.2f'|format(s.X.sd) }}{% else %}—{% endif %}</b></div>
+<div class="kpi"><span>Rata-rata waktu (dtk)</span><b id="k-tmean">{{ '%.2f'|format(s.time.mean) }}</b></div>
+<div class="kpi"><span>SD waktu (dtk)</span><b id="k-tsd">{{ '%.2f'|format(s.time.sd) }}</b></div>
+</div>
+
+<div class="panel">
+  <div class="panel-head">
+    <h3>Aktivitas Masuk Real-time · Siapa yang Sudah Mengisi</h3>
+    <a class="btn ghost sm" href="{{ url_for('peserta') }}?source={{ source }}&group={{ group }}">Lihat semua peserta →</a>
+  </div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Peserta</th><th>Kelompok &amp; Instansi (Jurusan / PT / Sekolah)</th><th>Status</th><th class="n">Skor</th><th class="n">Rata2 Waktu</th><th>Waktu Masuk</th><th>Sumber</th></tr></thead>
+      <tbody id="live-respondents-body">
+        {% for p in respondents %}
+        <tr data-rid="{{ p.respondent_id }}">
+          <td><b>{{ p.full_name }}</b><div class="sub-text mono">{{ p.respondent_id }} · {{ p.age_group }}</div></td>
+          <td><span class="badge grp">{{ p.participant_group }}</span> <span style="margin-left:6px">{{ p.affiliation }}</span></td>
+          <td>{% if p.status == 'Selesai' %}<span class="badge done">Selesai</span>{% else %}<span class="badge prog">Sedang mengisi</span>{% endif %}</td>
+          <td class="n">{% if p.n_cases > 0 %}<b>{{ p.score }}/{{ p.n_cases }}</b>{% else %}—{% endif %}</td>
+          <td class="n">{% if p.n_cases > 0 %}{{ '%.1f'|format(p.avg_time) }} dtk{% else %}—{% endif %}</td>
+          <td><span class="rel-time" data-ts="{{ p.created_at }}">—</span><div class="sub-text abs-time" data-ts="{{ p.created_at }}"></div></td>
+          <td>{% if p.source == 'FIELD_OBSERVATION' %}<span class="badge real">Nyata</span>{% else %}<span class="badge demo">Simulasi</span>{% endif %}</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="7">Belum ada peserta.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script type="application/json" id="stats">{{ s_json|safe }}</script>
+<script type="application/json" id="init-respondents">{{ respondents_json|safe }}</script>
+
+<div class="grid2"><div class="panel"><h3>Peluang salah per skenario, P(salah | skenario)</h3><div class="chart"><canvas id="c1" role="img" aria-label="Diagram batang peluang salah per skenario"></canvas></div></div>
+<div class="panel"><h3>PMF jumlah kesalahan per peserta (X) vs Binomial(5, p)</h3><div class="chart"><canvas id="c2" role="img" aria-label="Diagram batang PMF empiris dan binomial"></canvas></div></div></div>
+<div class="grid2"><div class="panel"><h3>CDF empiris X</h3><div class="chart"><canvas id="c3" role="img" aria-label="Grafik CDF"></canvas></div></div>
+<div class="panel"><h3>Histogram waktu respons (detik)</h3><div class="chart"><canvas id="c4" role="img" aria-label="Histogram waktu respons"></canvas></div></div></div>
+<div class="grid2">
+  <div class="panel"><h3>Tabel per skenario</h3><div class="scroll"><table id="tbl-case"><thead><tr><th>ID</th><th>Karakteristik</th><th>Kunci</th><th class="n">n</th><th class="n">Salah</th><th class="n">P(salah)</th></tr></thead>
+  <tbody>{% for c in s.by_case %}<tr><td>{{ c.case_id }}</td><td>{{ c.pattern }}</td><td>{{ c.true_label }}</td><td class="n">{{ c.n }}</td><td class="n">{{ c.wrong }}</td><td class="n">{{ '%.1f'|format(c.p_wrong*100) }}%</td></tr>{% endfor %}</tbody></table></div></div>
+  {% if s.X %}
+  <div class="panel"><h3>Tabel PMF dan CDF (n lengkap = <span id="pmf-n">{{ s.n_complete }}</span>)</h3><div class="scroll"><table id="tbl-pmf"><thead><tr><th>x</th>{% for i in range(6) %}<th class="n">{{ i }}</th>{% endfor %}</tr></thead>
+  <tbody>
+  <tr><td>Frekuensi</td>{% for v in s.X.freq %}<td class="n">{{ v }}</td>{% endfor %}</tr>
+  <tr><td>PMF</td>{% for v in s.X.pmf %}<td class="n">{{ '%.2f'|format(v) }}</td>{% endfor %}</tr>
+  <tr><td>CDF</td>{% for v in s.X.cdf %}<td class="n">{{ '%.2f'|format(v) }}</td>{% endfor %}</tr>
+  <tr><td>Binomial</td>{% for v in s.X.binom_pmf %}<td class="n">{{ '%.3f'|format(v) }}</td>{% endfor %}</tr>
+  </tbody></table></div>
+  <p class="hint" id="pmf-hint" style="margin-top:10px">Binomial(5, p={{ '%.3f'|format(s.X.binom_p) }}): E = {{ '%.3f'|format(s.X.binom_mean) }}, Var = {{ '%.3f'|format(s.X.binom_var) }}. Hanya baseline; asumsi independensi belum tentu terpenuhi.</p></div>
+  {% endif %}
+</div>
+<div class="panel"><h3>Perbandingan kelompok</h3><div class="scroll"><table id="tbl-group"><thead><tr><th>Kelompok</th><th class="n">Peserta</th><th class="n">Respons</th><th class="n">P(salah)</th></tr></thead>
+<tbody>{% for g in s.by_participant_group %}<tr><td>{{ g.name }}</td><td class="n">{{ g.respondents }}</td><td class="n">{{ g.n }}</td><td class="n">{{ '%.1f'|format(g.p_wrong*100) }}%</td></tr>{% endfor %}</tbody></table></div></div>
+{% endif %}
+<div class="toast" id="live-toast" role="status" aria-live="polite"></div>
+</main><script src="{{ url_for('static', filename='vendor/chart.umd.js') }}"></script><script src="{{ url_for('static', filename='dashboard.js') }}"></script>{% endblock %}

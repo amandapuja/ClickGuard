@@ -1,0 +1,4 @@
+<a href="{{ url_for('dashboard') }}" {% if active=='dash' %}aria-current="page"{% endif %}>Ringkasan</a>
+<a href="{{ url_for('peserta') }}" {% if active=='peserta' %}aria-current="page"{% endif %}>Peserta</a>
+<a href="{{ url_for('data') }}" {% if active=='data' %}aria-current="page"{% endif %}>Data respons</a>
+<form method="post" action="{{ url_for('logout') }}" style="display:inline"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><button type="submit">Keluar</button></form>
