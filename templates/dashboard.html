@@ -9,18 +9,14 @@
   <div class="live-meta">
     <span>Jam: <b id="wib-clock">--:--:-- WIB</b></span>
     <span>Sinkronisasi: <b id="last-sync">Baru saja</b></span>
-    <span>Nyata: <b id="cnt-real">{{ counts.FIELD_OBSERVATION }}</b> · Dummy: <b id="cnt-demo">{{ counts.SYNTHETIC_DEMO }}</b></span>
+    <span>Total Peserta: <b id="cnt-total">{{ counts.FIELD_OBSERVATION + counts.SYNTHETIC_DEMO }}</b></span>
   </div>
   <div class="live-actions">
     <button class="btn ghost sm" type="button" id="btn-live-toggle">Jeda Live</button>
-    <button class="btn ghost sm" type="button" id="btn-sim-one">+ Simulasikan 1 Peserta</button>
-    <button class="btn ghost sm" type="button" id="btn-sim-auto">Auto-Simulasi: OFF</button>
-    <button class="btn ghost sm" type="button" id="btn-reset-dummy">Reset Dummy</button>
   </div>
 </div>
 
 {% include "_filters.html" %}
-{% if source in ('ALL','SYNTHETIC_DEMO') and counts.SYNTHETIC_DEMO %}<div class="note" id="demo-note">Menampilkan data dummy realistis (<span id="note-demo-count">{{ counts.SYNTHETIC_DEMO }}</span> peserta: Mahasiswa, Karyawan PT, &amp; Siswa) dan pengisian nyata (<span id="note-real-count">{{ counts.FIELD_OBSERVATION }}</span> peserta). Gunakan filter <b>Pengisian nyata</b> untuk laporan akhir.</div>{% endif %}
 
 {% if not s.n_responses %}
 <div class="card" id="empty-card">Belum ada data untuk filter ini.</div>
@@ -42,11 +38,11 @@
 <div class="panel">
   <div class="panel-head">
     <h3>Aktivitas Masuk Real-time · Siapa yang Sudah Mengisi</h3>
-    <a class="btn ghost sm" href="{{ url_for('peserta') }}?source={{ source }}&group={{ group }}">Lihat semua peserta →</a>
+    <a class="btn ghost sm" href="{{ url_for('peserta') }}?group={{ group }}">Lihat semua peserta →</a>
   </div>
   <div class="scroll">
     <table>
-      <thead><tr><th>Peserta</th><th>Kelompok &amp; Instansi (Jurusan / PT / Sekolah)</th><th>Status</th><th class="n">Skor</th><th class="n">Rata2 Waktu</th><th>Waktu Masuk</th><th>Sumber</th></tr></thead>
+      <thead><tr><th>Peserta</th><th>Kelompok &amp; Instansi (Jurusan / PT / Sekolah)</th><th>Status</th><th class="n">Skor</th><th class="n">Rata2 Waktu</th><th>Waktu Masuk</th></tr></thead>
       <tbody id="live-respondents-body">
         {% for p in respondents %}
         <tr data-rid="{{ p.respondent_id }}">
@@ -56,10 +52,9 @@
           <td class="n">{% if p.n_cases > 0 %}<b>{{ p.score }}/{{ p.n_cases }}</b>{% else %}—{% endif %}</td>
           <td class="n">{% if p.n_cases > 0 %}{{ '%.1f'|format(p.avg_time) }} dtk{% else %}—{% endif %}</td>
           <td><span class="rel-time" data-ts="{{ p.created_at }}">—</span><div class="sub-text abs-time" data-ts="{{ p.created_at }}"></div></td>
-          <td>{% if p.source == 'FIELD_OBSERVATION' %}<span class="badge real">Nyata</span>{% else %}<span class="badge demo">Simulasi</span>{% endif %}</td>
         </tr>
         {% else %}
-        <tr><td colspan="7">Belum ada peserta.</td></tr>
+        <tr><td colspan="6">Belum ada peserta.</td></tr>
         {% endfor %}
       </tbody>
     </table>

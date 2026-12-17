@@ -70,7 +70,7 @@
     if (!list.length) {
       const tr = document.createElement('tr');
       const td = document.createElement('td');
-      td.colSpan = 11;
+      td.colSpan = 10;
       td.textContent = 'Belum ada peserta yang cocok dengan filter.';
       tr.appendChild(td);
       tbody.appendChild(tr);
@@ -129,13 +129,6 @@
       abs.textContent = fmtWIB(p.created_at);
       tdTime.append(rel, abs);
       tr.appendChild(tdTime);
-
-      const tdSrc = document.createElement('td');
-      const sr = document.createElement('span');
-      sr.className = 'badge ' + (p.source === 'FIELD_OBSERVATION' ? 'real' : 'demo');
-      sr.textContent = p.source === 'FIELD_OBSERVATION' ? 'Nyata' : 'Simulasi';
-      tdSrc.appendChild(sr);
-      tr.appendChild(tdSrc);
 
       tbody.appendChild(tr);
     });

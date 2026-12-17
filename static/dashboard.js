@@ -205,7 +205,7 @@
     if (!list.length) {
       const tr = document.createElement('tr');
       const td = document.createElement('td');
-      td.colSpan = 7;
+      td.colSpan = 6;
       td.textContent = 'Belum ada peserta.';
       tr.appendChild(td);
       tbody.appendChild(tr);
@@ -262,13 +262,7 @@
       abs.textContent = fmtWIB(p.created_at);
       td6.append(rel, abs);
 
-      const td7 = document.createElement('td');
-      const src = document.createElement('span');
-      src.className = 'badge ' + (p.source === 'FIELD_OBSERVATION' ? 'real' : 'demo');
-      src.textContent = p.source === 'FIELD_OBSERVATION' ? 'Nyata' : 'Simulasi';
-      td7.appendChild(src);
-
-      tr.append(td1, td2, td3, td4, td5, td6, td7);
+      tr.append(td1, td2, td3, td4, td5, td6);
       tbody.appendChild(tr);
     });
   }
@@ -297,10 +291,7 @@
     set('k-tsd', s.time.sd.toFixed(2));
 
     if (payload.counts) {
-      set('cnt-real', payload.counts.FIELD_OBSERVATION);
-      set('cnt-demo', payload.counts.SYNTHETIC_DEMO);
-      set('note-real-count', payload.counts.FIELD_OBSERVATION);
-      set('note-demo-count', payload.counts.SYNTHETIC_DEMO);
+      set('cnt-total', (payload.counts.FIELD_OBSERVATION || 0) + (payload.counts.SYNTHETIC_DEMO || 0));
     }
 
     c1.data.labels = s.by_case.map((c) => c.case_id + ' ' + c.pattern);
@@ -399,7 +390,6 @@
   }
 
   let liveOn = true;
-  let autoSimTimer = null;
 
   async function pollLive() {
     if (!liveOn) return;
@@ -432,64 +422,6 @@
       liveStatus.textContent = liveOn ? 'LIVE · REAL-TIME' : 'DIJEDA';
       btnLive.textContent = liveOn ? 'Jeda Live' : 'Lanjutkan Live';
       if (liveOn) pollLive();
-    });
-  }
-
-  async function simulateOne() {
-    try {
-      const r = await fetch('/admin/api/simulate', {
-        method: 'POST',
-        headers: { 'X-CSRF-Token': csrf, Accept: 'application/json' },
-      });
-      if (r.ok) {
-        await pollLive();
-      }
-    } catch (_) {}
-  }
-
-  const btnSim = document.getElementById('btn-sim-one');
-  if (btnSim) {
-    btnSim.addEventListener('click', async () => {
-      btnSim.disabled = true;
-      await simulateOne();
-      btnSim.disabled = false;
-    });
-  }
-
-  const btnAuto = document.getElementById('btn-sim-auto');
-  if (btnAuto) {
-    btnAuto.addEventListener('click', () => {
-      if (autoSimTimer) {
-        clearInterval(autoSimTimer);
-        autoSimTimer = null;
-        btnAuto.textContent = 'Auto-Simulasi: OFF';
-        btnAuto.classList.remove('on');
-      } else {
-        btnAuto.textContent = 'Auto-Simulasi: ON';
-        btnAuto.classList.add('on');
-        simulateOne();
-        autoSimTimer = setInterval(simulateOne, 7000);
-      }
-    });
-  }
-
-  const btnReset = document.getElementById('btn-reset-dummy');
-  if (btnReset) {
-    btnReset.addEventListener('click', async () => {
-      btnReset.disabled = true;
-      try {
-        const r = await fetch('/admin/api/reset-dummy', {
-          method: 'POST',
-          headers: { 'X-CSRF-Token': csrf, Accept: 'application/json' },
-        });
-        if (r.ok) {
-          knownIds.clear();
-          await pollLive();
-          showToast('Data dummy direset ke 100 peserta awal dengan waktu terbaru.');
-        }
-      } finally {
-        btnReset.disabled = false;
-      }
     });
   }
 })();

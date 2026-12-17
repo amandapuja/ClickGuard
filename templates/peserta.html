@@ -8,19 +8,13 @@
 <p class="hint" style="margin-bottom:16px">Hanya dapat diakses oleh admin. Menampilkan identitas, asal jurusan/PT/sekolah, status pengisian, skor, dan waktu masuk secara real-time.</p>
 
 <div class="bar">
-  <div class="seg" role="group" aria-label="Sumber data">
-    {% for k,l in [('ALL','Semua'),('SYNTHETIC_DEMO','Data dummy'),('FIELD_OBSERVATION','Pengisian nyata')] %}
-    <a href="?source={{k}}&group={{group}}&q={{q}}" {% if source==k %}aria-current="true"{% endif %}>{{l}}</a>
-    {% endfor %}
-  </div>
   <div class="seg" role="group" aria-label="Kelompok">
-    <a href="?source={{source}}&group=ALL&q={{q}}" {% if group not in groups %}aria-current="true"{% endif %}>Semua kelompok</a>
+    <a href="?group=ALL&q={{q}}" {% if group not in groups %}aria-current="true"{% endif %}>Semua kelompok</a>
     {% for g in groups %}
-    <a href="?source={{source}}&group={{g}}&q={{q}}" {% if group==g %}aria-current="true"{% endif %}>{{g}}</a>
+    <a href="?group={{g}}&q={{q}}" {% if group==g %}aria-current="true"{% endif %}>{{g}}</a>
     {% endfor %}
   </div>
   <form class="search-box" method="get" action="{{ url_for('peserta') }}">
-    <input type="hidden" name="source" value="{{ source }}">
     <input type="hidden" name="group" value="{{ group }}">
     <input type="search" id="search-q" name="q" value="{{ q }}" placeholder="Cari nama, jurusan, PT, sekolah...">
   </form>
@@ -45,7 +39,6 @@
           <th class="n">Rata2 Waktu</th>
           <th class="n">Yakin</th>
           <th>Waktu Masuk</th>
-          <th>Sumber</th>
         </tr>
       </thead>
       <tbody id="peserta-body">
@@ -61,10 +54,9 @@
           <td class="n">{% if p.n_cases > 0 %}{{ '%.1f'|format(p.avg_time) }} dtk{% else %}—{% endif %}</td>
           <td class="n">{% if p.n_cases > 0 %}{{ '%.1f'|format(p.avg_conf) }}/5{% else %}—{% endif %}</td>
           <td><span class="rel-time" data-ts="{{ p.created_at }}">—</span><div class="sub-text abs-time" data-ts="{{ p.created_at }}"></div></td>
-          <td>{% if p.source == 'FIELD_OBSERVATION' %}<span class="badge real">Nyata</span>{% else %}<span class="badge demo">Simulasi</span>{% endif %}</td>
         </tr>
         {% else %}
-        <tr><td colspan="11">Belum ada peserta yang cocok dengan filter.</td></tr>
+        <tr><td colspan="10">Belum ada peserta yang cocok dengan filter.</td></tr>
         {% endfor %}
       </tbody>
     </table>

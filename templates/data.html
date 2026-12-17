@@ -1,9 +1,9 @@
 {% extends "base.html" %}{% block title %}Data respons — ClickGuard admin{% endblock %}
 {% block nav %}{% set active='data' %}{% include "_adminnav.html" %}{% endblock %}
 {% block body %}<main class="wrap page"><h1 style="font-size:1.8rem">Data respons</h1>{% include "_filters.html" %}
-<div class="panel"><div class="scroll"><table><tr><th>Peserta</th><th>Nama &amp; Instansi</th><th>Kelompok</th><th>Stimulus</th><th>Kunci</th><th>Jawaban</th><th class="n">Benar</th><th class="n">Waktu (dtk)</th><th class="n">Yakin</th><th>Sumber</th></tr>
-{% for r in rows %}<tr><td class="mono">{{ r.respondent_id }}</td><td><b>{{ r.full_name }}</b><div class="sub-text">{{ r.affiliation }}</div></td><td>{{ r.participant_group }}</td><td>{{ r.case_id }}</td><td>{{ r.true_label }}</td><td>{{ r.response }}</td><td class="n">{{ r.correct }}</td><td class="n">{{ '%.1f'|format(r.response_time_seconds) }}</td><td class="n">{{ r.confidence }}</td><td>{% if r.source == 'FIELD_OBSERVATION' %}<span class="badge real">Nyata</span>{% else %}<span class="badge demo">Simulasi</span>{% endif %}</td></tr>
-{% else %}<tr><td colspan="10">Belum ada data.</td></tr>{% endfor %}</table></div>
+<div class="panel"><div class="scroll"><table><tr><th>Peserta</th><th>Nama &amp; Instansi</th><th>Kelompok</th><th>Stimulus</th><th>Kunci</th><th>Jawaban</th><th class="n">Benar</th><th class="n">Waktu (dtk)</th><th class="n">Yakin</th></tr>
+{% for r in rows %}<tr><td class="mono">{{ r.respondent_id }}</td><td><b>{{ r.full_name }}</b><div class="sub-text">{{ r.affiliation }}</div></td><td>{{ r.participant_group }}</td><td>{{ r.case_id }}</td><td>{{ r.true_label }}</td><td>{{ r.response }}</td><td class="n">{{ r.correct }}</td><td class="n">{{ '%.1f'|format(r.response_time_seconds) }}</td><td class="n">{{ r.confidence }}</td></tr>
+{% else %}<tr><td colspan="9">Belum ada data.</td></tr>{% endfor %}</table></div>
 <div class="pager"><span>{{ total }} baris · halaman {{ page }}/{{ pages }}</span>
-{% if page>1 %}<a class="btn ghost" style="padding:6px 12px;min-height:0" href="?source={{source}}&group={{group}}&page={{page-1}}">Sebelumnya</a>{% endif %}
-{% if page<pages %}<a class="btn ghost" style="padding:6px 12px;min-height:0" href="?source={{source}}&group={{group}}&page={{page+1}}">Berikutnya</a>{% endif %}</div></div></main>{% endblock %}
+{% if page>1 %}<a class="btn ghost" style="padding:6px 12px;min-height:0" href="?group={{group}}&page={{page-1}}">Sebelumnya</a>{% endif %}
+{% if page<pages %}<a class="btn ghost" style="padding:6px 12px;min-height:0" href="?group={{group}}&page={{page+1}}">Berikutnya</a>{% endif %}</div></div></main>{% endblock %}

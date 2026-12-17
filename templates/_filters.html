@@ -1,6 +1,4 @@
-<div class="bar"><div class="seg" role="group" aria-label="Sumber data">
-{% for k,l in [('ALL','Semua'),('SYNTHETIC_DEMO','Data dummy'),('FIELD_OBSERVATION','Pengisian nyata')] %}<a href="?source={{k}}&group={{group}}" {% if source==k %}aria-current="true"{% endif %}>{{l}}</a>{% endfor %}</div>
-<div class="seg" role="group" aria-label="Kelompok">
-<a href="?source={{source}}&group=ALL" {% if group not in groups %}aria-current="true"{% endif %}>Semua kelompok</a>
-{% for g in groups %}<a href="?source={{source}}&group={{g}}" {% if group==g %}aria-current="true"{% endif %}>{{g}}</a>{% endfor %}</div>
-<a class="btn ghost" style="padding:8px 14px;min-height:0;font-size:.9rem" href="{{ url_for('export') }}?source={{source}}&group={{group}}">Unduh CSV</a></div>
+<div class="bar"><div class="seg" role="group" aria-label="Kelompok">
+<a href="?group=ALL" {% if group not in groups %}aria-current="true"{% endif %}>Semua kelompok</a>
+{% for g in groups %}<a href="?group={{g}}" {% if group==g %}aria-current="true"{% endif %}>{{g}}</a>{% endfor %}</div>
+<a class="btn ghost" style="padding:8px 14px;min-height:0;font-size:.9rem" href="{{ url_for('export') }}?group={{group}}">Unduh CSV</a></div>
