@@ -241,6 +241,9 @@ def _seed_dummy_with_con(con):
     base_time = utc_now()
     seen: dict[str, datetime] = {}
     case_idx: dict[str, int] = {}
+    resp_rows: list[tuple] = []
+    ans_rows: list[tuple] = []
+
     with open(f, encoding="utf-8-sig") as fh:
         for idx, r in enumerate(csv.DictReader(fh)):
             rid = r["respondent_id"].strip()
@@ -256,23 +259,13 @@ def _seed_dummy_with_con(con):
                     grp = "Mahasiswa"
                 affiliation = (r.get("affiliation") or "Telkom University").strip()
                 age_group = (r.get("age_group") or "").strip() or None
-                if is_postgres():
-                    con.execute(
-                        """INSERT INTO respondents(respondent_id, full_name, participant_group, affiliation, age_group, source, created_at)
-                           VALUES (%s,%s,%s,%s,%s,%s,%s) ON CONFLICT (respondent_id) DO NOTHING""",
-                        (rid, full_name, grp, affiliation, age_group, "SYNTHETIC_DEMO", iso_now(resp_dt)),
-                    )
-                else:
-                    con.execute(
-                        """INSERT OR IGNORE INTO respondents(respondent_id, full_name, participant_group, affiliation, age_group, source, created_at)
-                           VALUES (?,?,?,?,?,?,?)""",
-                        (rid, full_name, grp, affiliation, age_group, "SYNTHETIC_DEMO", iso_now(resp_dt)),
-                    )
+                resp_rows.append((rid, full_name, grp, affiliation, age_group, "SYNTHETIC_DEMO", iso_now(resp_dt)))
+
             case_idx[rid] += 1
             ans_dt = seen[rid] + timedelta(seconds=case_idx[rid] * 9)
             if ans_dt > base_time:
                 ans_dt = base_time
-            vals = (
+            ans_rows.append((
                 rid,
                 r["case_id"].strip(),
                 r["response"].strip(),
@@ -281,19 +274,31 @@ def _seed_dummy_with_con(con):
                 int(r["confidence"]),
                 r["source"].strip(),
                 iso_now(ans_dt),
+            ))
+
+    if is_postgres():
+        with con.cursor() as cur:
+            cur.executemany(
+                """INSERT INTO respondents(respondent_id, full_name, participant_group, affiliation, age_group, source, created_at)
+                   VALUES (%s,%s,%s,%s,%s,%s,%s) ON CONFLICT (respondent_id) DO NOTHING""",
+                resp_rows,
             )
-            if is_postgres():
-                con.execute(
-                    """INSERT INTO responses(respondent_id,case_id,response,correct,response_time_seconds,confidence,source,created_at)
-                       VALUES (%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT (respondent_id, case_id) DO NOTHING""",
-                    vals,
-                )
-            else:
-                con.execute(
-                    """INSERT OR IGNORE INTO responses(respondent_id,case_id,response,correct,response_time_seconds,confidence,source,created_at)
-                       VALUES (?,?,?,?,?,?,?,?)""",
-                    vals,
-                )
+            cur.executemany(
+                """INSERT INTO responses(respondent_id,case_id,response,correct,response_time_seconds,confidence,source,created_at)
+                   VALUES (%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT (respondent_id, case_id) DO NOTHING""",
+                ans_rows,
+            )
+    else:
+        con.executemany(
+            """INSERT OR IGNORE INTO respondents(respondent_id, full_name, participant_group, affiliation, age_group, source, created_at)
+               VALUES (?,?,?,?,?,?,?)""",
+            resp_rows,
+        )
+        con.executemany(
+            """INSERT OR IGNORE INTO responses(respondent_id,case_id,response,correct,response_time_seconds,confidence,source,created_at)
+               VALUES (?,?,?,?,?,?,?,?)""",
+            ans_rows,
+        )
 
 
 def reset_dummy_data() -> int:

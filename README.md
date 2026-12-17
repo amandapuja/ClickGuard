@@ -7,7 +7,7 @@ Asesmen pengenalan phishing untuk penelitian Tugas Besar Teori Peluang (Telkom U
 - **Privasi & Akses Terbatas Admin**: Daftar peserta yang sudah mengisi, detail identitas, statistik Teori Peluang (PMF, CDF, Binomial baseline, histogram waktu respons), serta ekspor CSV **hanya dapat diakses setelah login admin** (`/admin/login`).
 - **Dashboard Real-time (`/admin` & `/admin/peserta`)**:
   - Auto-refresh live setiap 3 detik (`/admin/api/live`) dengan notifikasi toast dan penanda waktu relatif (`Baru saja`, `X mnt lalu`, WIB).
-  - Data dummy awal (`data/dummy_100_respons.csv`) berisi 20 profil realistis Indonesia (Mahasiswa, Karyawan PT, dan Siswa sekolah) lengkap dengan stempel waktu berjenjang.
+  - Data dummy awal (`data/dummy_100_respons.csv`) berisi 100 responden realistis Indonesia (500 respons: Mahasiswa, Karyawan PT, dan Siswa sekolah) lengkap dengan stempel waktu berjenjang.
   - Kontrol **Simulasikan 1 Peserta**, **Auto-Simulasi Demo**, dan **Reset Dummy** (hanya mereset `SYNTHETIC_DEMO` tanpa mengganggu pengisian nyata `FIELD_OBSERVATION`).
 - **Dual Database Backend**: Mendukung PostgreSQL (Neon / Vercel via `DATABASE_URL` atau `POSTGRES_URL`) dan fallback otomatis ke SQLite (`data/clickguard.db`) untuk pengembangan lokal.
 

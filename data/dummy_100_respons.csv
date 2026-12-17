@@ -1,101 +1,501 @@
-﻿respondent_id,full_name,participant_group,affiliation,age_group,minutes_ago,case_id,source,true_label,pattern,response,correct,response_time_seconds,confidence
-CG-101,Nadia Putri Maharani,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.4,5
-CG-101,Nadia Putri Maharani,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,11.2,4
-CG-101,Nadia Putri Maharani,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,6.9,5
-CG-101,Nadia Putri Maharani,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,7.5,4
-CG-101,Nadia Putri Maharani,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,6.2,5
-CG-102,Budi Santoso,Karyawan,Finance Analyst · PT Bank Mandiri (Persero) Tbk,25–34,4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.1,4
-CG-102,Budi Santoso,Karyawan,Finance Analyst · PT Bank Mandiri (Persero) Tbk,25–34,4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,17.8,3
-CG-102,Budi Santoso,Karyawan,Finance Analyst · PT Bank Mandiri (Persero) Tbk,25–34,4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,10.3,4
-CG-102,Budi Santoso,Karyawan,Finance Analyst · PT Bank Mandiri (Persero) Tbk,25–34,4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,13.4,4
-CG-102,Budi Santoso,Karyawan,Finance Analyst · PT Bank Mandiri (Persero) Tbk,25–34,4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,9.6,3
-CG-103,Raka Pratama Putra,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,6.4,5
-CG-103,Raka Pratama Putra,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,9.1,4
-CG-103,Raka Pratama Putra,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,7.8,5
-CG-103,Raka Pratama Putra,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,8.2,4
-CG-103,Raka Pratama Putra,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,14.5,3
-CG-104,Alya Zahra Ramadhani,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,8,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,15.6,3
-CG-104,Alya Zahra Ramadhani,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,8,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,21.4,2
-CG-104,Alya Zahra Ramadhani,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,8,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,11.8,4
-CG-104,Alya Zahra Ramadhani,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,8,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.7,3
-CG-104,Alya Zahra Ramadhani,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,8,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,9.9,4
-CG-105,Dimas Prasetyo Nugroho,Karyawan,Network Engineer · PT Telkom Indonesia Tbk,25–34,11,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,7.2,5
-CG-105,Dimas Prasetyo Nugroho,Karyawan,Network Engineer · PT Telkom Indonesia Tbk,25–34,11,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,8.9,5
-CG-105,Dimas Prasetyo Nugroho,Karyawan,Network Engineer · PT Telkom Indonesia Tbk,25–34,11,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,6.5,5
-CG-105,Dimas Prasetyo Nugroho,Karyawan,Network Engineer · PT Telkom Indonesia Tbk,25–34,11,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.4,4
-CG-105,Dimas Prasetyo Nugroho,Karyawan,Network Engineer · PT Telkom Indonesia Tbk,25–34,11,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.1,4
-CG-106,Fajar Ramadhan Wijaya,Mahasiswa,S1 Sains Data · Telkom University,18–24,14,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,10.8,4
-CG-106,Fajar Ramadhan Wijaya,Mahasiswa,S1 Sains Data · Telkom University,18–24,14,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,18.2,2
-CG-106,Fajar Ramadhan Wijaya,Mahasiswa,S1 Sains Data · Telkom University,18–24,14,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,16.4,3
-CG-106,Fajar Ramadhan Wijaya,Mahasiswa,S1 Sains Data · Telkom University,18–24,14,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,11.5,4
-CG-106,Fajar Ramadhan Wijaya,Mahasiswa,S1 Sains Data · Telkom University,18–24,14,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.7,3
-CG-107,Farhan Maulana Hakim,Siswa,XI TKJ · SMK Telkom Bandung,< 18,17,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,9.3,4
-CG-107,Farhan Maulana Hakim,Siswa,XI TKJ · SMK Telkom Bandung,< 18,17,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,13.6,3
-CG-107,Farhan Maulana Hakim,Siswa,XI TKJ · SMK Telkom Bandung,< 18,17,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,14.9,2
-CG-107,Farhan Maulana Hakim,Siswa,XI TKJ · SMK Telkom Bandung,< 18,17,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,10.4,4
-CG-107,Farhan Maulana Hakim,Siswa,XI TKJ · SMK Telkom Bandung,< 18,17,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.8,4
-CG-108,Siti Aulia Rahma,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,21,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,14.2,3
-CG-108,Siti Aulia Rahma,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,21,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,15.4,3
-CG-108,Siti Aulia Rahma,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,21,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,9.7,4
-CG-108,Siti Aulia Rahma,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,21,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,11.1,4
-CG-108,Siti Aulia Rahma,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,21,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.9,4
-CG-109,Ratna Dewi Permata,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,25,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,11.4,4
-CG-109,Ratna Dewi Permata,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,25,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,19.1,2
-CG-109,Ratna Dewi Permata,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,25,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,8.6,5
-CG-109,Ratna Dewi Permata,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,25,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,17.3,3
-CG-109,Ratna Dewi Permata,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,25,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,10.2,4
-CG-110,Bagas Adi Saputra,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,29,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,5.8,5
-CG-110,Bagas Adi Saputra,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,29,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,7.9,4
-CG-110,Bagas Adi Saputra,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,29,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,6.1,5
-CG-110,Bagas Adi Saputra,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,29,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,7.2,5
-CG-110,Bagas Adi Saputra,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,29,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,5.9,5
-CG-111,Nayla Syifa Azhari,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,33,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,18.7,3
-CG-111,Nayla Syifa Azhari,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,33,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,22.4,2
-CG-111,Nayla Syifa Azhari,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,33,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,13.5,3
-CG-111,Nayla Syifa Azhari,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,33,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,11.6,4
-CG-111,Nayla Syifa Azhari,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,33,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,10.8,3
-CG-112,Keisha Amelia Putri,Mahasiswa,S1 Manajemen Bisnis · Telkom University,18–24,37,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,13.4,4
-CG-112,Keisha Amelia Putri,Mahasiswa,S1 Manajemen Bisnis · Telkom University,18–24,37,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,16.8,2
-CG-112,Keisha Amelia Putri,Mahasiswa,S1 Manajemen Bisnis · Telkom University,18–24,37,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,11.2,4
-CG-112,Keisha Amelia Putri,Mahasiswa,S1 Manajemen Bisnis · Telkom University,18–24,37,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.7,4
-CG-112,Keisha Amelia Putri,Mahasiswa,S1 Manajemen Bisnis · Telkom University,18–24,37,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.5,5
-CG-113,Hendra Wijaya Kusuma,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,35–44,41,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,16.9,3
-CG-113,Hendra Wijaya Kusuma,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,35–44,41,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,14.5,3
-CG-113,Hendra Wijaya Kusuma,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,35–44,41,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,12.8,4
-CG-113,Hendra Wijaya Kusuma,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,35–44,41,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,19.4,2
-CG-113,Hendra Wijaya Kusuma,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,35–44,41,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,11.3,3
-CG-114,Muhammad Rizky Fauzan,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,46,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.1,5
-CG-114,Muhammad Rizky Fauzan,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,46,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,10.7,4
-CG-114,Muhammad Rizky Fauzan,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,46,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,13.9,2
-CG-114,Muhammad Rizky Fauzan,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,46,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.5,4
-CG-114,Muhammad Rizky Fauzan,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,46,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.4,4
-CG-115,Rafi Akbar Pratama,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,51,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,9.8,4
-CG-115,Rafi Akbar Pratama,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,51,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,15.3,3
-CG-115,Rafi Akbar Pratama,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,51,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,10.1,4
-CG-115,Rafi Akbar Pratama,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,51,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,8.6,4
-CG-115,Rafi Akbar Pratama,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,51,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.2,5
-CG-116,Maya Indah Sari,Karyawan,Customer Ops · PT Shopee International Indonesia,25–34,57,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,10.4,4
-CG-116,Maya Indah Sari,Karyawan,Customer Ops · PT Shopee International Indonesia,25–34,57,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,12.9,3
-CG-116,Maya Indah Sari,Karyawan,Customer Ops · PT Shopee International Indonesia,25–34,57,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,8.8,5
-CG-116,Maya Indah Sari,Karyawan,Customer Ops · PT Shopee International Indonesia,25–34,57,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,11.2,4
-CG-116,Maya Indah Sari,Karyawan,Customer Ops · PT Shopee International Indonesia,25–34,57,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,16.5,2
-CG-117,Dinda Larasati Kusuma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,64,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,9.2,4
-CG-117,Dinda Larasati Kusuma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,64,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,11.8,4
-CG-117,Dinda Larasati Kusuma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,64,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,7.6,5
-CG-117,Dinda Larasati Kusuma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,64,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,8.4,5
-CG-117,Dinda Larasati Kusuma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,64,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,6.8,4
-CG-118,Zahra Khairunnisa,Siswa,X MIPA 4 · SMA Taruna Bakti Bandung,< 18,72,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,17.4,2
-CG-118,Zahra Khairunnisa,Siswa,X MIPA 4 · SMA Taruna Bakti Bandung,< 18,72,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,20.6,2
-CG-118,Zahra Khairunnisa,Siswa,X MIPA 4 · SMA Taruna Bakti Bandung,< 18,72,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,15.1,3
-CG-118,Zahra Khairunnisa,Siswa,X MIPA 4 · SMA Taruna Bakti Bandung,< 18,72,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,18.9,2
-CG-118,Zahra Khairunnisa,Siswa,X MIPA 4 · SMA Taruna Bakti Bandung,< 18,72,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,12.2,3
-CG-119,Arif Budiman Santosa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,79,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.5,3
-CG-119,Arif Budiman Santosa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,79,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,17.1,2
-CG-119,Arif Budiman Santosa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,79,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,10.9,4
-CG-119,Arif Budiman Santosa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,79,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,11.4,4
-CG-119,Arif Budiman Santosa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,79,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,9.3,4
-CG-120,Agus Setiawan,Karyawan,IT Support · PT Astra International Tbk,35–44,88,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.7,5
-CG-120,Agus Setiawan,Karyawan,IT Support · PT Astra International Tbk,35–44,88,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,10.4,4
-CG-120,Agus Setiawan,Karyawan,IT Support · PT Astra International Tbk,35–44,88,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,9.1,4
-CG-120,Agus Setiawan,Karyawan,IT Support · PT Astra International Tbk,35–44,88,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,10.8,5
-CG-120,Agus Setiawan,Karyawan,IT Support · PT Astra International Tbk,35–44,88,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.2,4
+respondent_id,full_name,participant_group,affiliation,age_group,minutes_ago,case_id,source,true_label,pattern,response,correct,response_time_seconds,confidence
+CG-001,Nadia Oktaviani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,1.0,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,11.0,3
+CG-001,Nadia Oktaviani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,1.0,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,14.6,5
+CG-001,Nadia Oktaviani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,1.0,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,16.2,5
+CG-001,Nadia Oktaviani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,1.0,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.3,3
+CG-001,Nadia Oktaviani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,1.0,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,16.8,4
+CG-002,Raka Sari,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,5.8,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,13.6,1
+CG-002,Raka Sari,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,5.8,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,8.1,5
+CG-002,Raka Sari,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,5.8,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,10.6,3
+CG-002,Raka Sari,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,5.8,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.7,2
+CG-002,Raka Sari,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,5.8,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,6.0,4
+CG-003,Fajar Nugroho,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,9.8,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.9,3
+CG-003,Fajar Nugroho,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,9.8,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,11.4,1
+CG-003,Fajar Nugroho,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,9.8,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,14.8,4
+CG-003,Fajar Nugroho,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,9.8,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.4,3
+CG-003,Fajar Nugroho,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,9.8,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.6,1
+CG-004,Siti Anggraini,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,13.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,10.1,2
+CG-004,Siti Anggraini,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,13.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,13.2,3
+CG-004,Siti Anggraini,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,13.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,17.8,5
+CG-004,Siti Anggraini,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,13.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,14.9,4
+CG-004,Siti Anggraini,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,13.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,6.4,3
+CG-005,Bagas Fitriani,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,≥ 45,17.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,13.7,2
+CG-005,Bagas Fitriani,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,≥ 45,17.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,14.6,3
+CG-005,Bagas Fitriani,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,≥ 45,17.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,14.6,5
+CG-005,Bagas Fitriani,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,≥ 45,17.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,6.2,4
+CG-005,Bagas Fitriani,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,≥ 45,17.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.4,3
+CG-006,Keisha Wibowo,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,19.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,7.8,2
+CG-006,Keisha Wibowo,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,19.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,11.7,4
+CG-006,Keisha Wibowo,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,19.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,8.5,2
+CG-006,Keisha Wibowo,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,19.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.8,5
+CG-006,Keisha Wibowo,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,19.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,9.6,1
+CG-007,Muhammad Rahma,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,22.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,8.4,4
+CG-007,Muhammad Rahma,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,22.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,14.9,2
+CG-007,Muhammad Rahma,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,22.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,17.1,2
+CG-007,Muhammad Rahma,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,22.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,23.4,4
+CG-007,Muhammad Rahma,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,22.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,12.9,4
+CG-008,Dinda Hakim,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,27.8,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,23.7,3
+CG-008,Dinda Hakim,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,27.8,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,20.2,3
+CG-008,Dinda Hakim,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,27.8,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,14.5,5
+CG-008,Dinda Hakim,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,27.8,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,14.6,5
+CG-008,Dinda Hakim,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,27.8,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,10.1,4
+CG-009,Arif Fauzan,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,31.9,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,15.3,4
+CG-009,Arif Fauzan,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,31.9,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,9.0,3
+CG-009,Arif Fauzan,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,31.9,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,5.9,5
+CG-009,Arif Fauzan,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,31.9,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,13.2,2
+CG-009,Arif Fauzan,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,31.9,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,5.1,3
+CG-010,Budi Gunawan,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,37.1,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,15.5,4
+CG-010,Budi Gunawan,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,37.1,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,17.8,4
+CG-010,Budi Gunawan,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,37.1,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,22.2,2
+CG-010,Budi Gunawan,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,37.1,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,18.0,1
+CG-010,Budi Gunawan,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,37.1,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,20.8,1
+CG-011,Dimas Putri,Karyawan,IT Support · PT Astra International Tbk,35–44,42.0,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,19.4,3
+CG-011,Dimas Putri,Karyawan,IT Support · PT Astra International Tbk,35–44,42.0,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,14.9,4
+CG-011,Dimas Putri,Karyawan,IT Support · PT Astra International Tbk,35–44,42.0,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,17.8,4
+CG-011,Dimas Putri,Karyawan,IT Support · PT Astra International Tbk,35–44,42.0,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,6.2,2
+CG-011,Dimas Putri,Karyawan,IT Support · PT Astra International Tbk,35–44,42.0,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,17.4,3
+CG-012,Ratna Azzahra,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,46.0,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,10.9,4
+CG-012,Ratna Azzahra,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,46.0,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,17.3,4
+CG-012,Ratna Azzahra,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,46.0,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,18.6,5
+CG-012,Ratna Azzahra,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,46.0,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,7.4,1
+CG-012,Ratna Azzahra,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,46.0,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,14.5,1
+CG-013,Hendra Maulana,Karyawan,Business Development · PT XL Axiata Tbk,35–44,48.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,17.0,3
+CG-013,Hendra Maulana,Karyawan,Business Development · PT XL Axiata Tbk,35–44,48.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,22.8,5
+CG-013,Hendra Maulana,Karyawan,Business Development · PT XL Axiata Tbk,35–44,48.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,22.1,2
+CG-013,Hendra Maulana,Karyawan,Business Development · PT XL Axiata Tbk,35–44,48.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,6.3,5
+CG-013,Hendra Maulana,Karyawan,Business Development · PT XL Axiata Tbk,35–44,48.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.9,4
+CG-014,Maya Permatasari,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,51.0,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,7.9,1
+CG-014,Maya Permatasari,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,51.0,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,19.4,2
+CG-014,Maya Permatasari,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,51.0,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,18.1,5
+CG-014,Maya Permatasari,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,51.0,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.1,2
+CG-014,Maya Permatasari,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,51.0,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,15.4,5
+CG-015,Agus Rahmawati,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,53.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,11.1,3
+CG-015,Agus Rahmawati,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,53.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,12.3,2
+CG-015,Agus Rahmawati,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,53.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,19.3,1
+CG-015,Agus Rahmawati,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,53.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,21.5,4
+CG-015,Agus Rahmawati,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,53.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.2,3
+CG-016,Alya Purnama,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,25–34,56.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,6.3,3
+CG-016,Alya Purnama,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,25–34,56.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,13.1,5
+CG-016,Alya Purnama,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,25–34,56.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,10.8,4
+CG-016,Alya Purnama,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,25–34,56.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,15.5,5
+CG-016,Alya Purnama,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,25–34,56.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,9.9,4
+CG-017,Farhan Fauzan,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,58.9,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,15.7,3
+CG-017,Farhan Fauzan,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,58.9,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,5.0,4
+CG-017,Farhan Fauzan,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,58.9,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,15.0,5
+CG-017,Farhan Fauzan,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,58.9,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.5,4
+CG-017,Farhan Fauzan,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,58.9,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,16.2,3
+CG-018,Nayla Fitriani,Siswa,XII MIPA 4 · SMAN 2 Yogyakarta,< 18,62.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,17.6,5
+CG-018,Nayla Fitriani,Siswa,XII MIPA 4 · SMAN 2 Yogyakarta,< 18,62.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,13.5,4
+CG-018,Nayla Fitriani,Siswa,XII MIPA 4 · SMAN 2 Yogyakarta,< 18,62.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,22.0,3
+CG-018,Nayla Fitriani,Siswa,XII MIPA 4 · SMAN 2 Yogyakarta,< 18,62.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,6.4,4
+CG-018,Nayla Fitriani,Siswa,XII MIPA 4 · SMAN 2 Yogyakarta,< 18,62.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,6.9,5
+CG-019,Rafi Prasetyo,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,65.5,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,10.9,4
+CG-019,Rafi Prasetyo,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,65.5,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,15.4,4
+CG-019,Rafi Prasetyo,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,65.5,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,9.8,4
+CG-019,Rafi Prasetyo,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,65.5,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.0,4
+CG-019,Rafi Prasetyo,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,18–24,65.5,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,15.9,4
+CG-020,Zahra Hakim,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,69.9,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,17.2,4
+CG-020,Zahra Hakim,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,69.9,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,12.9,3
+CG-020,Zahra Hakim,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,69.9,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,11.6,3
+CG-020,Zahra Hakim,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,69.9,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,15.4,3
+CG-020,Zahra Hakim,Siswa,XII TKJ 2 · SMK Telkom Malang,< 18,69.9,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,14.9,4
+CG-021,Tiara Safitri,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,71.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,5.2,5
+CG-021,Tiara Safitri,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,71.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,11.0,1
+CG-021,Tiara Safitri,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,71.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,15.6,4
+CG-021,Tiara Safitri,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,71.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.9,5
+CG-021,Tiara Safitri,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,71.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,12.3,4
+CG-022,Ilham Anggraini,Siswa,XI RPL 2 · SMK Telkom Purwokerto,< 18,74.9,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,10.9,3
+CG-022,Ilham Anggraini,Siswa,XI RPL 2 · SMK Telkom Purwokerto,< 18,74.9,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,17.1,5
+CG-022,Ilham Anggraini,Siswa,XI RPL 2 · SMK Telkom Purwokerto,< 18,74.9,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,13.5,4
+CG-022,Ilham Anggraini,Siswa,XI RPL 2 · SMK Telkom Purwokerto,< 18,74.9,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.4,3
+CG-022,Ilham Anggraini,Siswa,XI RPL 2 · SMK Telkom Purwokerto,< 18,74.9,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,5.3,4
+CG-023,Putri Fitriani,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,79.8,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,18.0,4
+CG-023,Putri Fitriani,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,79.8,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,20.3,5
+CG-023,Putri Fitriani,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,79.8,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,15.2,3
+CG-023,Putri Fitriani,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,79.8,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,10.9,3
+CG-023,Putri Fitriani,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,79.8,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,14.6,3
+CG-024,Kevin Susanto,Karyawan,Software Engineer · PT Bukalapak.com Tbk,25–34,83.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,14.8,4
+CG-024,Kevin Susanto,Karyawan,Software Engineer · PT Bukalapak.com Tbk,25–34,83.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,15.7,5
+CG-024,Kevin Susanto,Karyawan,Software Engineer · PT Bukalapak.com Tbk,25–34,83.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,5.6,4
+CG-024,Kevin Susanto,Karyawan,Software Engineer · PT Bukalapak.com Tbk,25–34,83.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,14.0,3
+CG-024,Kevin Susanto,Karyawan,Software Engineer · PT Bukalapak.com Tbk,25–34,83.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.3,5
+CG-025,Anisa Maulana,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,86.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,9.5,3
+CG-025,Anisa Maulana,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,86.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,8.2,1
+CG-025,Anisa Maulana,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,86.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,19.4,4
+CG-025,Anisa Maulana,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,86.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,18.4,4
+CG-025,Anisa Maulana,Mahasiswa,D3 Rekayasa Perangkat Lunak · Telkom University,18–24,86.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,12.0,3
+CG-026,Bayu Oktaviani,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,89.1,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,10.4,1
+CG-026,Bayu Oktaviani,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,89.1,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,5.7,5
+CG-026,Bayu Oktaviani,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,89.1,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,5.9,3
+CG-026,Bayu Oktaviani,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,89.1,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,5.3,5
+CG-026,Bayu Oktaviani,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,89.1,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,14.5,2
+CG-027,Rizka Ramadhani,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,93.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,15.4,5
+CG-027,Rizka Ramadhani,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,93.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,13.7,3
+CG-027,Rizka Ramadhani,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,93.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,19.6,4
+CG-027,Rizka Ramadhani,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,93.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,21.1,3
+CG-027,Rizka Ramadhani,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,93.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.4,3
+CG-028,Andi Wijaya,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,96.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,13.9,1
+CG-028,Andi Wijaya,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,96.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,17.7,3
+CG-028,Andi Wijaya,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,96.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,6.7,3
+CG-028,Andi Wijaya,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,96.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,21.0,4
+CG-028,Andi Wijaya,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,96.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,6.2,3
+CG-029,Salsa Wijaya,Mahasiswa,S1 Teknik Elektro · Telkom University,18–24,100.9,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,22.3,2
+CG-029,Salsa Wijaya,Mahasiswa,S1 Teknik Elektro · Telkom University,18–24,100.9,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,18.6,1
+CG-029,Salsa Wijaya,Mahasiswa,S1 Teknik Elektro · Telkom University,18–24,100.9,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,12.2,2
+CG-029,Salsa Wijaya,Mahasiswa,S1 Teknik Elektro · Telkom University,18–24,100.9,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,17.5,2
+CG-029,Salsa Wijaya,Mahasiswa,S1 Teknik Elektro · Telkom University,18–24,100.9,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,11.8,4
+CG-030,Yoga Rahmawati,Mahasiswa,S1 Sains Data · Telkom University,18–24,103.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,15.6,3
+CG-030,Yoga Rahmawati,Mahasiswa,S1 Sains Data · Telkom University,18–24,103.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,6.2,3
+CG-030,Yoga Rahmawati,Mahasiswa,S1 Sains Data · Telkom University,18–24,103.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,5.5,2
+CG-030,Yoga Rahmawati,Mahasiswa,S1 Sains Data · Telkom University,18–24,103.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.5,4
+CG-030,Yoga Rahmawati,Mahasiswa,S1 Sains Data · Telkom University,18–24,103.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.8,5
+CG-031,Dewi Santoso,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,106.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,18.6,5
+CG-031,Dewi Santoso,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,106.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,10.5,4
+CG-031,Dewi Santoso,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,106.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,14.9,3
+CG-031,Dewi Santoso,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,106.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,22.8,4
+CG-031,Dewi Santoso,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,106.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,12.6,5
+CG-032,Alvin Budiman,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,109.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,20.7,4
+CG-032,Alvin Budiman,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,109.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,20.1,5
+CG-032,Alvin Budiman,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,109.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,23.3,5
+CG-032,Alvin Budiman,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,109.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,7.2,3
+CG-032,Alvin Budiman,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,109.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,12.4,3
+CG-033,Naufal Fauzan,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,112.1,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,6.5,5
+CG-033,Naufal Fauzan,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,112.1,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,14.3,5
+CG-033,Naufal Fauzan,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,112.1,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,10.3,4
+CG-033,Naufal Fauzan,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,112.1,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.9,1
+CG-033,Naufal Fauzan,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,112.1,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,11.1,2
+CG-034,Sinta Safitri,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,114.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.0,3
+CG-034,Sinta Safitri,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,114.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,8.6,5
+CG-034,Sinta Safitri,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,114.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,10.7,5
+CG-034,Sinta Safitri,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,114.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,15.2,4
+CG-034,Sinta Safitri,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,114.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,16.8,2
+CG-035,Cahya Hermawan,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,118.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.3,1
+CG-035,Cahya Hermawan,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,118.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,15.2,2
+CG-035,Cahya Hermawan,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,118.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,18.7,1
+CG-035,Cahya Hermawan,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,118.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,15.2,5
+CG-035,Cahya Hermawan,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,118.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,16.8,4
+CG-036,Gilang Hidayat,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,120.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,13.0,4
+CG-036,Gilang Hidayat,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,120.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,9.6,2
+CG-036,Gilang Hidayat,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,120.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,18.5,4
+CG-036,Gilang Hidayat,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,120.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.9,4
+CG-036,Gilang Hidayat,Karyawan,Customer Operations · PT Shopee International Indonesia,≥ 45,120.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,16.6,3
+CG-037,Lestari Oktaviani,Karyawan,Business Development · PT XL Axiata Tbk,25–34,124.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,7.4,3
+CG-037,Lestari Oktaviani,Karyawan,Business Development · PT XL Axiata Tbk,25–34,124.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,21.0,2
+CG-037,Lestari Oktaviani,Karyawan,Business Development · PT XL Axiata Tbk,25–34,124.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,12.0,3
+CG-037,Lestari Oktaviani,Karyawan,Business Development · PT XL Axiata Tbk,25–34,124.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.6,4
+CG-037,Lestari Oktaviani,Karyawan,Business Development · PT XL Axiata Tbk,25–34,124.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,19.3,3
+CG-038,Daffa Purnama,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,128.1,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,15.0,4
+CG-038,Daffa Purnama,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,128.1,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,6.1,4
+CG-038,Daffa Purnama,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,128.1,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,10.4,3
+CG-038,Daffa Purnama,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,128.1,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,11.1,1
+CG-038,Daffa Purnama,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,128.1,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,13.2,4
+CG-039,Taufik Maulana,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,131.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,23.2,5
+CG-039,Taufik Maulana,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,131.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,12.7,4
+CG-039,Taufik Maulana,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,131.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,23.3,3
+CG-039,Taufik Maulana,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,131.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,23.1,3
+CG-039,Taufik Maulana,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,131.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,15.1,5
+CG-040,Citra Putra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,134.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,9.1,3
+CG-040,Citra Putra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,134.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,11.4,4
+CG-040,Citra Putra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,134.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,23.5,5
+CG-040,Citra Putra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,134.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,12.0,4
+CG-040,Citra Putra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,134.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,16.5,4
+CG-041,Reza Khairunnisa,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,139.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,19.5,5
+CG-041,Reza Khairunnisa,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,139.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,19.4,4
+CG-041,Reza Khairunnisa,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,139.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,16.1,3
+CG-041,Reza Khairunnisa,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,139.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,19.3,2
+CG-041,Reza Khairunnisa,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,25–34,139.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,18.5,5
+CG-042,Intan Budiman,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,35–44,144.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.8,3
+CG-042,Intan Budiman,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,35–44,144.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,13.0,1
+CG-042,Intan Budiman,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,35–44,144.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,6.0,4
+CG-042,Intan Budiman,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,35–44,144.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,14.8,5
+CG-042,Intan Budiman,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,35–44,144.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,13.4,3
+CG-043,Bima Puspitasari,Karyawan,Staff Administrasi · PT PLN (Persero),25–34,146.5,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,19.3,5
+CG-043,Bima Puspitasari,Karyawan,Staff Administrasi · PT PLN (Persero),25–34,146.5,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,21.7,4
+CG-043,Bima Puspitasari,Karyawan,Staff Administrasi · PT PLN (Persero),25–34,146.5,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,16.3,4
+CG-043,Bima Puspitasari,Karyawan,Staff Administrasi · PT PLN (Persero),25–34,146.5,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,18.4,3
+CG-043,Bima Puspitasari,Karyawan,Staff Administrasi · PT PLN (Persero),25–34,146.5,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,11.4,3
+CG-044,Yuni Khairunnisa,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,151.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,13.4,5
+CG-044,Yuni Khairunnisa,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,151.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,16.9,3
+CG-044,Yuni Khairunnisa,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,151.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,12.9,2
+CG-044,Yuni Khairunnisa,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,151.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.1,3
+CG-044,Yuni Khairunnisa,Mahasiswa,S1 Sistem Informasi · Universitas Brawijaya,18–24,151.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,7.4,3
+CG-045,Eko Rahma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,154.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,16.9,4
+CG-045,Eko Rahma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,154.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,12.7,4
+CG-045,Eko Rahma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,154.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,15.3,4
+CG-045,Eko Rahma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,154.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,4.9,4
+CG-045,Eko Rahma,Mahasiswa,S1 Ilmu Komputer · Universitas Pendidikan Indonesia,18–24,154.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.1,3
+CG-046,Wulan Maulana,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,157.9,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,7.6,2
+CG-046,Wulan Maulana,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,157.9,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,10.8,4
+CG-046,Wulan Maulana,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,157.9,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,15.2,3
+CG-046,Wulan Maulana,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,157.9,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.3,4
+CG-046,Wulan Maulana,Siswa,XI RPL 1 · SMKN 1 Cimahi,< 18,157.9,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,13.0,2
+CG-047,Galih Lestari,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,25–34,162.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,9.2,5
+CG-047,Galih Lestari,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,25–34,162.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,14.3,3
+CG-047,Galih Lestari,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,25–34,162.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,5.3,2
+CG-047,Galih Lestari,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,25–34,162.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,6.7,3
+CG-047,Galih Lestari,Karyawan,QA Engineer · PT Bank Rakyat Indonesia (Persero) Tbk,25–34,162.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.8,4
+CG-048,Vina Cahyani,Karyawan,Tax & Accounting · PT Unilever Indonesia Tbk,25–34,165.0,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,23.2,4
+CG-048,Vina Cahyani,Karyawan,Tax & Accounting · PT Unilever Indonesia Tbk,25–34,165.0,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,17.8,3
+CG-048,Vina Cahyani,Karyawan,Tax & Accounting · PT Unilever Indonesia Tbk,25–34,165.0,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,9.9,3
+CG-048,Vina Cahyani,Karyawan,Tax & Accounting · PT Unilever Indonesia Tbk,25–34,165.0,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,18.6,3
+CG-048,Vina Cahyani,Karyawan,Tax & Accounting · PT Unilever Indonesia Tbk,25–34,165.0,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,13.2,2
+CG-049,Rendi Gunawan,Karyawan,Cyber Security Analyst · PT Bank Negara Indonesia Tbk,25–34,169.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,13.4,5
+CG-049,Rendi Gunawan,Karyawan,Cyber Security Analyst · PT Bank Negara Indonesia Tbk,25–34,169.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,6.7,4
+CG-049,Rendi Gunawan,Karyawan,Cyber Security Analyst · PT Bank Negara Indonesia Tbk,25–34,169.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,11.0,2
+CG-049,Rendi Gunawan,Karyawan,Cyber Security Analyst · PT Bank Negara Indonesia Tbk,25–34,169.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.6,5
+CG-049,Rendi Gunawan,Karyawan,Cyber Security Analyst · PT Bank Negara Indonesia Tbk,25–34,169.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,16.9,5
+CG-050,Amelia Ramadhan,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,173.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,6.7,3
+CG-050,Amelia Ramadhan,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,173.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,19.2,2
+CG-050,Amelia Ramadhan,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,173.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,14.5,2
+CG-050,Amelia Ramadhan,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,173.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,17.5,1
+CG-050,Amelia Ramadhan,Siswa,XII IPS 3 · SMAN 1 Bogor,< 18,173.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,21.2,3
+CG-051,Fahri Wulandari,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,177.9,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,16.0,5
+CG-051,Fahri Wulandari,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,177.9,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,14.0,3
+CG-051,Fahri Wulandari,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,177.9,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,19.1,3
+CG-051,Fahri Wulandari,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,177.9,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,8.9,5
+CG-051,Fahri Wulandari,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,177.9,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,16.7,2
+CG-052,Melani Fitriani,Karyawan,Network Engineer · PT Telkom Indonesia (Persero) Tbk,25–34,182.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,10.1,1
+CG-052,Melani Fitriani,Karyawan,Network Engineer · PT Telkom Indonesia (Persero) Tbk,25–34,182.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,9.2,4
+CG-052,Melani Fitriani,Karyawan,Network Engineer · PT Telkom Indonesia (Persero) Tbk,25–34,182.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,10.8,1
+CG-052,Melani Fitriani,Karyawan,Network Engineer · PT Telkom Indonesia (Persero) Tbk,25–34,182.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,6.9,5
+CG-052,Melani Fitriani,Karyawan,Network Engineer · PT Telkom Indonesia (Persero) Tbk,25–34,182.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,6.2,1
+CG-053,Aldi Handayani,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,185.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,14.7,5
+CG-053,Aldi Handayani,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,185.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,13.0,4
+CG-053,Aldi Handayani,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,185.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,18.8,2
+CG-053,Aldi Handayani,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,185.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,23.7,3
+CG-053,Aldi Handayani,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,185.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,10.9,2
+CG-054,Nisa Kartika,Siswa,X IPS 2 · SMAN 1 Bekasi,< 18,188.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,7.6,4
+CG-054,Nisa Kartika,Siswa,X IPS 2 · SMAN 1 Bekasi,< 18,188.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,15.9,3
+CG-054,Nisa Kartika,Siswa,X IPS 2 · SMAN 1 Bekasi,< 18,188.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,8.9,5
+CG-054,Nisa Kartika,Siswa,X IPS 2 · SMAN 1 Bekasi,< 18,188.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,20.2,2
+CG-054,Nisa Kartika,Siswa,X IPS 2 · SMAN 1 Bekasi,< 18,188.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,18.1,3
+CG-055,Hafiz Ramadhan,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,35–44,192.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,15.6,3
+CG-055,Hafiz Ramadhan,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,35–44,192.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,14.2,3
+CG-055,Hafiz Ramadhan,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,35–44,192.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,23.7,4
+CG-055,Hafiz Ramadhan,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,35–44,192.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,20.6,2
+CG-055,Hafiz Ramadhan,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,35–44,192.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.9,5
+CG-056,Risma Anggraini,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,196.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.2,2
+CG-056,Risma Anggraini,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,196.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,23.0,3
+CG-056,Risma Anggraini,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,196.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,16.8,4
+CG-056,Risma Anggraini,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,196.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,7.0,2
+CG-056,Risma Anggraini,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,196.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,12.2,5
+CG-057,Yusuf Maulana,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,200.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,5.2,5
+CG-057,Yusuf Maulana,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,200.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,13.1,3
+CG-057,Yusuf Maulana,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,200.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,15.1,4
+CG-057,Yusuf Maulana,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,200.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.5,5
+CG-057,Yusuf Maulana,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,200.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,12.9,3
+CG-058,Tari Prasetyo,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,204.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,14.3,3
+CG-058,Tari Prasetyo,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,204.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,21.5,5
+CG-058,Tari Prasetyo,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,204.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,21.7,2
+CG-058,Tari Prasetyo,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,204.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.4,4
+CG-058,Tari Prasetyo,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,204.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,21.0,2
+CG-059,Fikri Hidayat,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,208.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.1,5
+CG-059,Fikri Hidayat,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,208.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,20.3,4
+CG-059,Fikri Hidayat,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,208.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,7.1,4
+CG-059,Fikri Hidayat,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,208.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,18.4,4
+CG-059,Fikri Hidayat,Siswa,XII MIPA 2 · SMAN 3 Bandung,< 18,208.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,15.4,3
+CG-060,Laila Rahma,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,211.9,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,17.6,5
+CG-060,Laila Rahma,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,211.9,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,10.3,2
+CG-060,Laila Rahma,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,211.9,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,22.1,2
+CG-060,Laila Rahma,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,211.9,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,14.7,2
+CG-060,Laila Rahma,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,211.9,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,14.6,5
+CG-061,Dani Prasetyo,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,214.8,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,10.5,4
+CG-061,Dani Prasetyo,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,214.8,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,14.8,4
+CG-061,Dani Prasetyo,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,214.8,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,17.0,1
+CG-061,Dani Prasetyo,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,214.8,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,10.0,4
+CG-061,Dani Prasetyo,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,214.8,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,5.2,4
+CG-062,Bella Kartika,Mahasiswa,S1 Sains Data · Telkom University,18–24,218.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.3,5
+CG-062,Bella Kartika,Mahasiswa,S1 Sains Data · Telkom University,18–24,218.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,5.1,4
+CG-062,Bella Kartika,Mahasiswa,S1 Sains Data · Telkom University,18–24,218.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,8.4,5
+CG-062,Bella Kartika,Mahasiswa,S1 Sains Data · Telkom University,18–24,218.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.2,5
+CG-062,Bella Kartika,Mahasiswa,S1 Sains Data · Telkom University,18–24,218.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,10.2,2
+CG-063,Irfan Ramadhani,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,18–24,223.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,12.1,1
+CG-063,Irfan Ramadhani,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,18–24,223.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,15.9,5
+CG-063,Irfan Ramadhani,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,18–24,223.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,21.3,3
+CG-063,Irfan Ramadhani,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,18–24,223.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,15.1,4
+CG-063,Irfan Ramadhani,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,18–24,223.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,13.6,4
+CG-064,Puspita Azzahra,Mahasiswa,S1 Ilmu Komputer · Universitas Indonesia,18–24,226.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,14.0,2
+CG-064,Puspita Azzahra,Mahasiswa,S1 Ilmu Komputer · Universitas Indonesia,18–24,226.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,8.5,3
+CG-064,Puspita Azzahra,Mahasiswa,S1 Ilmu Komputer · Universitas Indonesia,18–24,226.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,17.0,3
+CG-064,Puspita Azzahra,Mahasiswa,S1 Ilmu Komputer · Universitas Indonesia,18–24,226.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,15.2,4
+CG-064,Puspita Azzahra,Mahasiswa,S1 Ilmu Komputer · Universitas Indonesia,18–24,226.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,10.4,5
+CG-065,Teguh Hermawan,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,230.9,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,17.2,4
+CG-065,Teguh Hermawan,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,230.9,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,7.3,4
+CG-065,Teguh Hermawan,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,230.9,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,10.6,4
+CG-065,Teguh Hermawan,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,230.9,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,11.2,2
+CG-065,Teguh Hermawan,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,230.9,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.5,3
+CG-066,Karina Budiman,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,25–34,234.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,18.4,3
+CG-066,Karina Budiman,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,25–34,234.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,16.9,3
+CG-066,Karina Budiman,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,25–34,234.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,8.8,3
+CG-066,Karina Budiman,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,25–34,234.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.8,5
+CG-066,Karina Budiman,Karyawan,Marketing Ops · PT Indosat Ooredoo Hutchison Tbk,25–34,234.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.0,3
+CG-067,Adit Kurniawan,Siswa,XI IPA 2 · SMA Al-Azhar Bandung,< 18,236.5,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,11.2,2
+CG-067,Adit Kurniawan,Siswa,XI IPA 2 · SMA Al-Azhar Bandung,< 18,236.5,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,23.1,5
+CG-067,Adit Kurniawan,Siswa,XI IPA 2 · SMA Al-Azhar Bandung,< 18,236.5,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,21.2,2
+CG-067,Adit Kurniawan,Siswa,XI IPA 2 · SMA Al-Azhar Bandung,< 18,236.5,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,14.5,3
+CG-067,Adit Kurniawan,Siswa,XI IPA 2 · SMA Al-Azhar Bandung,< 18,236.5,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,11.8,4
+CG-068,Silvia Azhari,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,239.0,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,15.2,5
+CG-068,Silvia Azhari,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,239.0,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,11.1,3
+CG-068,Silvia Azhari,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,239.0,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,22.4,4
+CG-068,Silvia Azhari,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,239.0,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,15.0,4
+CG-068,Silvia Azhari,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,239.0,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,18.0,1
+CG-069,Zaki Safitri,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,241.5,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.7,5
+CG-069,Zaki Safitri,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,241.5,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,14.5,2
+CG-069,Zaki Safitri,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,241.5,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,6.9,4
+CG-069,Zaki Safitri,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,241.5,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.7,5
+CG-069,Zaki Safitri,Siswa,XII RPL 1 · SMKN 4 Bandung,< 18,241.5,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,14.4,3
+CG-070,Mutiara Anggraini,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,244.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,15.5,5
+CG-070,Mutiara Anggraini,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,244.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,14.4,4
+CG-070,Mutiara Anggraini,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,244.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,18.3,4
+CG-070,Mutiara Anggraini,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,244.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,20.2,3
+CG-070,Mutiara Anggraini,Siswa,XI MIPA 1 · SMAN 2 Bandung,< 18,244.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,21.0,4
+CG-071,Surya Saputra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,249.5,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.4,4
+CG-071,Surya Saputra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,249.5,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,15.0,4
+CG-071,Surya Saputra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,249.5,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,22.8,3
+CG-071,Surya Saputra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,249.5,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,23.6,2
+CG-071,Surya Saputra,Mahasiswa,S1 Teknik Industri · Telkom University,18–24,249.5,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,20.1,4
+CG-072,Kirana Puspitasari,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,252.1,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.6,4
+CG-072,Kirana Puspitasari,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,252.1,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,12.6,2
+CG-072,Kirana Puspitasari,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,252.1,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,7.1,5
+CG-072,Kirana Puspitasari,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,252.1,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,11.0,5
+CG-072,Kirana Puspitasari,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,252.1,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,23.6,3
+CG-073,Rizky Yuliana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,256.5,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,12.9,3
+CG-073,Rizky Yuliana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,256.5,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,13.3,5
+CG-073,Rizky Yuliana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,256.5,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,8.0,3
+CG-073,Rizky Yuliana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,256.5,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,12.9,3
+CG-073,Rizky Yuliana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,256.5,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,9.5,4
+CG-074,Shafa Ramadhan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,25–34,259.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,23.1,3
+CG-074,Shafa Ramadhan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,25–34,259.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,23.5,5
+CG-074,Shafa Ramadhan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,25–34,259.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,13.9,4
+CG-074,Shafa Ramadhan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,25–34,259.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.6,1
+CG-074,Shafa Ramadhan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,25–34,259.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,23.7,3
+CG-075,Faisal Maulida,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,262.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.7,1
+CG-075,Faisal Maulida,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,262.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,9.7,4
+CG-075,Faisal Maulida,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,262.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,13.5,4
+CG-075,Faisal Maulida,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,262.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,9.8,2
+CG-075,Faisal Maulida,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,262.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,13.2,3
+CG-076,Fitri Wijaya,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,266.1,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.5,4
+CG-076,Fitri Wijaya,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,266.1,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,11.5,5
+CG-076,Fitri Wijaya,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,266.1,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,9.5,4
+CG-076,Fitri Wijaya,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,266.1,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,15.8,5
+CG-076,Fitri Wijaya,Mahasiswa,S1 Manajemen Bisnis Telekomunikasi · Telkom University,18–24,266.1,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,19.9,5
+CG-077,Radit Oktaviani,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,268.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,16.8,3
+CG-077,Radit Oktaviani,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,268.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,6.7,3
+CG-077,Radit Oktaviani,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,268.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,7.9,2
+CG-077,Radit Oktaviani,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,268.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,8.8,5
+CG-077,Radit Oktaviani,Mahasiswa,S1 Sains Data · Institut Teknologi Sepuluh Nopember,18–24,268.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,15.5,4
+CG-078,Ayu Dewi,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,18–24,270.8,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,10.0,3
+CG-078,Ayu Dewi,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,18–24,270.8,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,16.9,5
+CG-078,Ayu Dewi,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,18–24,270.8,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,12.1,5
+CG-078,Ayu Dewi,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,18–24,270.8,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.7,3
+CG-078,Ayu Dewi,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,18–24,270.8,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.0,4
+CG-079,Danang Kartika,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,273.8,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,14.8,2
+CG-079,Danang Kartika,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,273.8,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,8.8,4
+CG-079,Danang Kartika,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,273.8,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,9.5,4
+CG-079,Danang Kartika,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,273.8,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,21.7,2
+CG-079,Danang Kartika,Siswa,XII IPS 1 · SMAN 8 Jakarta,< 18,273.8,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,10.7,3
+CG-080,Nabila Santoso,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,277.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,14.3,3
+CG-080,Nabila Santoso,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,277.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,7.7,4
+CG-080,Nabila Santoso,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,277.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,19.3,1
+CG-080,Nabila Santoso,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,277.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.3,1
+CG-080,Nabila Santoso,Mahasiswa,S1 Sistem Informasi · Telkom University,18–24,277.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,8.9,4
+CG-081,Kurnia Maulida,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,281.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,12.4,5
+CG-081,Kurnia Maulida,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,281.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,9.2,2
+CG-081,Kurnia Maulida,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,281.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,19.0,5
+CG-081,Kurnia Maulida,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,281.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,23.0,1
+CG-081,Kurnia Maulida,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,281.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,11.6,3
+CG-082,Salma Firmansyah,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,285.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.7,3
+CG-082,Salma Firmansyah,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,285.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,6.5,3
+CG-082,Salma Firmansyah,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,285.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,14.0,4
+CG-082,Salma Firmansyah,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,285.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,4.9,3
+CG-082,Salma Firmansyah,Siswa,XI TKJ 1 · SMK Telkom Bandung,< 18,285.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,7.5,5
+CG-083,Haris Ramadhani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,290.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,19.8,3
+CG-083,Haris Ramadhani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,290.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,22.2,4
+CG-083,Haris Ramadhani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,290.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,15.5,5
+CG-083,Haris Ramadhani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,290.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.1,2
+CG-083,Haris Ramadhani,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,290.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,18.2,2
+CG-084,Nadine Utami,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,293.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,14.6,4
+CG-084,Nadine Utami,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,293.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,12.4,4
+CG-084,Nadine Utami,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,293.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,18.9,5
+CG-084,Nadine Utami,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,293.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,17.2,3
+CG-084,Nadine Utami,Karyawan,Product Analyst · PT Traveloka Indonesia,18–24,293.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,20.1,4
+CG-085,Rama Budiman,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,297.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,15.6,3
+CG-085,Rama Budiman,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,297.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,20.4,2
+CG-085,Rama Budiman,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,297.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,17.4,2
+CG-085,Rama Budiman,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,297.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,13.2,4
+CG-085,Rama Budiman,Karyawan,Customer Operations · PT Shopee International Indonesia,25–34,297.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,12.4,2
+CG-086,Syifa Kartika,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,299.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,22.4,2
+CG-086,Syifa Kartika,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,299.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,18.4,4
+CG-086,Syifa Kartika,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,299.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,11.0,4
+CG-086,Syifa Kartika,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,299.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,16.9,4
+CG-086,Syifa Kartika,Karyawan,Internal Audit · PT Kereta Api Indonesia (Persero),25–34,299.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,6.9,5
+CG-087,Iqbal Ramadhani,Karyawan,Customer Operations · PT Shopee International Indonesia,35–44,302.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,20.0,3
+CG-087,Iqbal Ramadhani,Karyawan,Customer Operations · PT Shopee International Indonesia,35–44,302.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,12.6,1
+CG-087,Iqbal Ramadhani,Karyawan,Customer Operations · PT Shopee International Indonesia,35–44,302.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,22.8,1
+CG-087,Iqbal Ramadhani,Karyawan,Customer Operations · PT Shopee International Indonesia,35–44,302.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,8.6,1
+CG-087,Iqbal Ramadhani,Karyawan,Customer Operations · PT Shopee International Indonesia,35–44,302.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,18.5,1
+CG-088,Devi Wulandari,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,304.5,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,23.3,2
+CG-088,Devi Wulandari,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,304.5,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,7.0,2
+CG-088,Devi Wulandari,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,304.5,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,17.5,1
+CG-088,Devi Wulandari,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,304.5,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,7.5,2
+CG-088,Devi Wulandari,Karyawan,HR & People Ops · PT GoTo Gojek Tokopedia Tbk,25–34,304.5,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,14.5,4
+CG-089,Bintang Khairunnisa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,308.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,17.7,1
+CG-089,Bintang Khairunnisa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,308.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,21.7,3
+CG-089,Bintang Khairunnisa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,308.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,12.6,1
+CG-089,Bintang Khairunnisa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,308.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.2,4
+CG-089,Bintang Khairunnisa,Mahasiswa,S1 Akuntansi · Universitas Padjadjaran,18–24,308.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,20.9,3
+CG-090,Hana Gunawan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,310.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,14.2,4
+CG-090,Hana Gunawan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,310.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,14.5,4
+CG-090,Hana Gunawan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,310.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,16.9,5
+CG-090,Hana Gunawan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,310.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,18.2,2
+CG-090,Hana Gunawan,Mahasiswa,S1 Desain Komunikasi Visual · Telkom University,18–24,310.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,20.8,2
+CG-091,Arya Dewi,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,313.0,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,9.6,1
+CG-091,Arya Dewi,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,313.0,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,15.4,1
+CG-091,Arya Dewi,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,313.0,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,15.8,4
+CG-091,Arya Dewi,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,313.0,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,7.6,5
+CG-091,Arya Dewi,Mahasiswa,S1 Manajemen · Universitas Airlangga,18–24,313.0,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,19.0,5
+CG-092,Larissa Maulana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,315.4,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,13.1,3
+CG-092,Larissa Maulana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,315.4,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,15.3,3
+CG-092,Larissa Maulana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,315.4,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,16.1,3
+CG-092,Larissa Maulana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,315.4,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,11.3,1
+CG-092,Larissa Maulana,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,315.4,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,11.4,1
+CG-093,Wahyu Lestari,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,318.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,10.8,4
+CG-093,Wahyu Lestari,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,318.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,10.9,4
+CG-093,Wahyu Lestari,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,318.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,7.2,3
+CG-093,Wahyu Lestari,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,318.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,9.2,5
+CG-093,Wahyu Lestari,Mahasiswa,S1 Teknik Informatika · Telkom University,18–24,318.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,15.7,5
+CG-094,Gita Permata,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,≥ 45,321.1,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,8.6,3
+CG-094,Gita Permata,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,≥ 45,321.1,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,12.6,3
+CG-094,Gita Permata,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,≥ 45,321.1,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,23.6,3
+CG-094,Gita Permata,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,≥ 45,321.1,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,12.7,5
+CG-094,Gita Permata,Karyawan,Supply Chain · PT Indofood CBP Sukses Makmur Tbk,≥ 45,321.1,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,19.6,4
+CG-095,Prasetyo Cahyani,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,324.7,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,10.8,5
+CG-095,Prasetyo Cahyani,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,324.7,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,11.9,5
+CG-095,Prasetyo Cahyani,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,324.7,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Legitimate,0,16.4,3
+CG-095,Prasetyo Cahyani,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,324.7,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,21.1,4
+CG-095,Prasetyo Cahyani,Mahasiswa,S1 Teknologi Informasi · Universitas Gadjah Mada,18–24,324.7,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,21.4,4
+CG-096,Celine Utami,Mahasiswa,S1 Teknik Elektro · Telkom University,25–34,329.6,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,21.7,3
+CG-096,Celine Utami,Mahasiswa,S1 Teknik Elektro · Telkom University,25–34,329.6,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,19.9,4
+CG-096,Celine Utami,Mahasiswa,S1 Teknik Elektro · Telkom University,25–34,329.6,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,16.5,4
+CG-096,Celine Utami,Mahasiswa,S1 Teknik Elektro · Telkom University,25–34,329.6,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,20.9,5
+CG-096,Celine Utami,Mahasiswa,S1 Teknik Elektro · Telkom University,25–34,329.6,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,17.3,3
+CG-097,Zulfikar Safitri,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,≥ 45,332.3,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,20.6,5
+CG-097,Zulfikar Safitri,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,≥ 45,332.3,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,12.7,4
+CG-097,Zulfikar Safitri,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,≥ 45,332.3,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,16.9,5
+CG-097,Zulfikar Safitri,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,≥ 45,332.3,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,14.0,5
+CG-097,Zulfikar Safitri,Karyawan,Procurement Staff · PT Pertamina Patra Niaga,≥ 45,332.3,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,13.8,3
+CG-098,Mira Permatasari,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,335.8,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Legitimate,0,20.7,4
+CG-098,Mira Permatasari,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,335.8,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,7.3,3
+CG-098,Mira Permatasari,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,335.8,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,19.5,3
+CG-098,Mira Permatasari,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,335.8,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,19.2,4
+CG-098,Mira Permatasari,Mahasiswa,S1 Teknik Telekomunikasi · Telkom University,18–24,335.8,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,18.6,2
+CG-099,Anton Gunawan,Karyawan,Product Analyst · PT Traveloka Indonesia,≥ 45,340.2,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,19.4,4
+CG-099,Anton Gunawan,Karyawan,Product Analyst · PT Traveloka Indonesia,≥ 45,340.2,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Legitimate,0,9.4,3
+CG-099,Anton Gunawan,Karyawan,Product Analyst · PT Traveloka Indonesia,≥ 45,340.2,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,7.7,3
+CG-099,Anton Gunawan,Karyawan,Product Analyst · PT Traveloka Indonesia,≥ 45,340.2,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Legitimate,1,21.8,3
+CG-099,Anton Gunawan,Karyawan,Product Analyst · PT Traveloka Indonesia,≥ 45,340.2,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Phishing,0,17.8,4
+CG-100,Elsa Permana,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,344.1,SIM-01,SYNTHETIC_DEMO,Phishing,Domain menyerupai merek,Phishing,1,7.9,5
+CG-100,Elsa Permana,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,344.1,SIM-02,SYNTHETIC_DEMO,Phishing,Banyak subdomain,Phishing,1,8.6,4
+CG-100,Elsa Permana,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,344.1,SIM-03,SYNTHETIC_DEMO,Phishing,Ajakan verifikasi mendesak,Phishing,1,12.5,5
+CG-100,Elsa Permana,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,344.1,SIM-04,SYNTHETIC_DEMO,Legitimate,Portal kampus resmi,Phishing,0,5.8,2
+CG-100,Elsa Permana,Mahasiswa,S1 Teknik Informatika · Institut Teknologi Bandung,18–24,344.1,SIM-05,SYNTHETIC_DEMO,Legitimate,Tautan informasi publik,Legitimate,1,11.8,4

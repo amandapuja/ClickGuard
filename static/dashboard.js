@@ -485,7 +485,7 @@
         if (r.ok) {
           knownIds.clear();
           await pollLive();
-          showToast('Data dummy direset ke 20 peserta awal dengan waktu terbaru.');
+          showToast('Data dummy direset ke 100 peserta awal dengan waktu terbaru.');
         }
       } finally {
         btnReset.disabled = false;
